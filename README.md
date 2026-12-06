@@ -1,4 +1,4 @@
-# 효원시 운영 시뮬레이터 (DEMO 3.4)
+# 효원시 운영 시뮬레이터 (DEMO)
 
 Streamlit Community Cloud 배포용 파일입니다. 앱의 기능 코드는 업로드된 DEMO 3.4의 `app.py`를 그대로 사용했습니다.
 
